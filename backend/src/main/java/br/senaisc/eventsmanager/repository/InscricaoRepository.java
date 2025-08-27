@@ -1,0 +1,9 @@
+package br.senaisc.eventsmanager.repository;
+
+import br.senaisc.eventsmanager.model.Inscricao;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.List;
+
+public interface InscricaoRepository extends JpaRepository<Inscricao, Integer> {
+    List<Inscricao> findByParticipanteCpf(String cpf);
+}
